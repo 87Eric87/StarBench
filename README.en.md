@@ -360,6 +360,8 @@ Three meters appear below the composer after the first reply. Once the model has
 
 ### Context compaction
 
+StarBench still reads the file each time the model asks. If two full reads of the same path show identical UTF-8 text from line one to the end, and the earlier text is still in the request, StarBench sends a one-line note when that saves space. If the earlier copy was cleared or summarized, the next surviving read carries the full text. The conversation on screen keeps the originals. This does not apply to plain chats or conversations moved between workspaces.
+
 As a conversation grows, each request carries more history and can eventually exceed the model's context limit. Before that happens, StarBench compacts the conversation in three steps, starting with the least expensive.
 
 1. **Fit tool results to the available space.** Combined tool output in one step can use up to one quarter of the compaction threshold. At the default threshold of 80%, that is 20% of the model's context. Anything over the limit is cut off. A note at the end gives the number of characters omitted. The model can reread portions with `offset` and `limit`. Models with large contexts are unaffected because each result already has a 30,000-character cap. Small-context local models receive much shorter results.

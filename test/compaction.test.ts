@@ -48,6 +48,77 @@ const job = (messages: StoredMessage[], over: Partial<CompactJob> = {}): Compact
 /** A summary as a mark holds it, for the tests that only look at what is sent. */
 const summed = (sent: string): CompactionMark => ({ role: 'compaction', at: 1, before: 9000, after: 3000, summary: { text: 'gist', sent, covers: 2, said: 1, files: 0 } })
 
+const fullRead = (id: string, content: string, path = 'file.ts'): StoredMessage[] => [says('', [reads(id, path)]), result(id, content)]
+const outputs = (messages: StoredMessage[]) => sendable(messages).filter((m) => m.role === 'tool').map((m) => m.content)
+const pageA = '1\t' + words(1000, 'version A') + '\n[EOF]'
+const pageB = '1\t' + words(1000, 'version B') + '\n[EOF]'
+
+test('only the same complete read in the visible history is shortened, without changing the transcript', () => {
+  const a = fullRead('1', pageA)
+  const again = fullRead('2', pageA)
+  const history = [...a, ...again, ...fullRead('3', pageB), ...fullRead('4', pageB), ...fullRead('5', pageA)]
+  const saved = structuredClone(history)
+  const [first, short, changed, repeated, reverted] = outputs(history)
+  assert.deepEqual([first, changed, reverted], [pageA, pageB, pageA])
+  assert.match(short, /^\[.*unchanged.*\]$/i)
+  assert.ok(estimateTokens(short) < 30)
+  assert.equal(repeated, short)
+  assert.deepEqual(history, saved)
+  assert.deepEqual(outputs([...a, summed('earlier work'), ...again]), [pageA])
+  assert.deepEqual(outputs([a[0], { ...result('1', pageA), cleared: 'gone' }, ...again]), ['gone', pageA])
+  assert.deepEqual(sendable(history, false), history)
+})
+
+test('partial reads, warnings, unrelated paths and ambiguous calls cannot stand in for a full read', () => {
+  for (const text of [pageA.slice(0, -5), pageA.replace('1\t', '2\t'), 'Warning\n' + pageA, '1\tx\n[EOF]', 'Error: not found']) {
+    assert.deepEqual(outputs([...fullRead('1', text), ...fullRead('2', text)]), [text, text])
+  }
+  const first = fullRead('1', pageA)
+  assert.deepEqual(outputs([...first, ...fullRead('2', pageA, 'other.ts')]), [pageA, pageA])
+  for (const calls of [[{ ...reads('1', 'file.ts'), arguments: '{' }], [reads('1', 'file.ts'), reads('1', 'other.ts')], []]) {
+    assert.deepEqual(outputs([...first, says('', calls), result('1', pageA)]), [pageA, pageA])
+  }
+  const warning = pageA.replace('\n[EOF]', '\n[Repeated: keep this warning.]\n[EOF]')
+  assert.ok(outputs([...first, ...fullRead('2', warning)])[1].includes('[Repeated: keep this warning.]'))
+})
+
+test('clearing old reads keeps the latest version even when an earlier duplicate pointed at the old one', async () => {
+  const history = [user('read'), ...fullRead('1', pageA), ...fullRead('2', pageA), ...fullRead('3', pageB)]
+  const total = () => sendable(history).reduce((n, m) => n + storedWeight(m), 0)
+  const before = total()
+  const { mark } = await compact(job(history, { base: 0, limit: 1300 }))
+  assert.equal(mark?.before, before)
+  assert.equal(mark?.after, total())
+  assert.deepEqual(outputs(history), [note(pageA.length), note(pageA.length), pageB])
+  assert.ok(mark!.after <= 1300)
+})
+
+test('clearing cannot leave just a small old version, or bill a restored full read as a single line', async () => {
+  for (const old of ['1\ttiny\n[EOF]', pageB]) {
+    const history = [user('read'), ...fullRead('1', old), ...fullRead('2', pageB), user(words(350))]
+    const { mark } = await compact(job(history, { base: 0, limit: 500 }))
+    const sent = outputs(history)
+    assert.ok(!sent.includes(old) || sent[1] === pageB)
+    assert.doesNotMatch(sent[1], /unchanged/i)
+    assert.ok(mark && mark.after <= 500)
+    assert.equal(mark.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))
+  }
+})
+
+test('the first surviving duplicate expands and counts at full weight after clearing', async () => {
+  const history = [...fullRead('1', pageA), ...fullRead('2', pageB), ...fullRead('3', pageB), user(words(200))]
+  const { mark } = await compact(job(history, { base: 0, limit: 1500 }))
+  assert.deepEqual(outputs(history), [note(pageA.length), note(pageB.length), pageB])
+  assert.equal(mark?.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))
+})
+
+test('a duplicate too large to keep alone cannot slip past the boundary at the price of a note', async () => {
+  const history = [user('go'), ...fullRead('1', pageA), ...fullRead('2', pageA)]
+  const { mark } = await compact(job(history, { base: 0, limit: 300, summarize: async () => 'read file' }))
+  assert.ok(mark && mark.after <= 300)
+  assert.equal(mark.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))
+})
+
 test('what is sent starts at the summary in force, and has a line where a result was cleared', () => {
   const first = says('', [reads('c1', 'a.ts')])
   const last = says('done')
