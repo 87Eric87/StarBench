@@ -3,13 +3,13 @@
 // libsecret); they are never written in plain text or sent to the renderer.
 
 import { app, safeStorage } from 'electron'
+import { pruneResults } from './result-store.ts'
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 import { categoryOf } from '../shared/archive-categories.ts'
 import { readsPdfs } from '../shared/attachments.ts'
 import { readChanges } from '../shared/changed-lines.ts'
 import { readConversationModel } from '../shared/conversation-model.ts'
-import type { CompactionSettings } from '../shared/compaction.ts'
 import { NOT_SAVED, SESSION_BROKEN, notKept, notRead, notSaved } from '../shared/own-files.ts'
 import { DEFAULT_PERMISSION_MODE } from '../shared/permissions.ts'
 import type { PermissionMode } from '../shared/permissions.ts'
@@ -524,7 +524,7 @@ export function setCompaction(change: unknown): Promise<Settings> {
 }
 
 /** Whether, and from where on, conversations are compacted by themselves. */
-export async function compactionSettings(): Promise<CompactionSettings> {
+export async function compactionSettings(): Promise<Settings['compaction']> {
   return model.compactionOf(await loadStored())
 }
 
@@ -1334,7 +1334,10 @@ export function deleteSession(id: string): Promise<boolean> {
 }
 
 /** Deletes what a conversation that is deleted kept in files of its own. Rejects where it cannot; nothing there is no failure. */
-export const dropSessionPictures = async (id: string): Promise<void> => dropPictures(id, picturesRoot())
+export const dropSessionPictures = async (id: string): Promise<void> => {
+  await pruneResults(app.getPath('userData'),id,[])
+  await dropPictures(id, picturesRoot())
+}
 
 /** Whether a conversation of this id has its file, whatever that holds. Rejects where that cannot be told. */
 export async function hasSessionFile(id: string): Promise<boolean> {
