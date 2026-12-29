@@ -19,6 +19,8 @@ extraResources:
   # Also make the terms readable without extracting app.asar.
   - from: LICENSE
     to: licenses/LICENSE
+    # Without an explicit filter electron-builder excludes LICENSE from app.asar.
+    filter: ["**/*"]
   - from: LICENSES
     to: licenses/LICENSES
   - from: plugins
