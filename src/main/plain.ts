@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A plain chat: a turn in which the model is sent what was said and nothing of the app's, and has
 // no tools to call (`TurnOptions.plain` in agent.ts). This file says what such a turn is sent of
 // a conversation that had tools in it before, what is kept of its reply, and what its messages

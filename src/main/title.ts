@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The name a conversation goes by in the list. It starts as the first words the person wrote.
 // Once the first turn is over, the model in use is asked for a short title of what the
 // conversation is about, and that takes the place of those words: "帮我查找 GitHub 上的

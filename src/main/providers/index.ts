@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The model services the app can talk to, by the format they speak. They are only reached through
 // here, so that nothing they report holds a key or a password (secrets.ts).
 

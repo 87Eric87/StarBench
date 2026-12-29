@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A text file that a link in an answer names at a line of it ("src/main/index.ts:42"), looked at in
 // the window at that line (D11): its words with the number of each line beside them, and the line
 // that was meant marked in the middle. The main process read the file from where the link was

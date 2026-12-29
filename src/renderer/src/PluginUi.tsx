@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The interfaces of plugins, in the page. A plugin that is switched on and has a `ui/index.js`
 // is loaded here: the module is fetched from the plugin's own address (shared/plugin-ui.ts), its
 // `setup` is called once with what the app has for it, and the components it gives back are

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The list of folders the user has worked in, offered again when picking a folder.
 // Nothing in this file depends on Electron.
 

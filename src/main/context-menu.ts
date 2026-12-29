@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The menu of a right-click in the window. Electron shows none by itself, so without this a
 // right-click did nothing anywhere: no paste in the message box, no copy in an answer (GitHub
 // issue #1). The menu is about text and nothing more: no link is opened from it (a link in an

@@ -850,4 +850,8 @@ src/main/
 
 ## 许可证
 
-[MIT](LICENSE)
+StarBench 桌面主程序（`src/`，包括插件加载器和插件接口的实现）采用 [GPL-3.0-only](LICENSES/GPL-3.0-only.txt)，附加 [StarBench 插件例外 1.0](LICENSES/StarBench-Plugin-Exception-1.0.txt)。
+
+第三方插件只要符合例外条件，作者就可以自选许可证，包括闭源许可，也可以把插件和主程序一起分发。插件须是可选的独立扩展，只能通过公开的[后台接口](docs/plugins.md)或[界面接口](docs/plugin-ui.md)与主程序交互，不能复制、改写或替换主程序的实现。分发主程序及其修改版时，仍须遵守 GPLv3。
+
+除非另有标注，`src/` 以外的项目自有文件采用 [MIT](LICENSES/MIT.txt)，包括插件类型声明、文档、示例、Skill 和内置调试面板。0.1.0-r.19 及更早版本已按 MIT 发布的内容继续适用原授权。各文件的许可范围见 [LICENSE](LICENSE)。

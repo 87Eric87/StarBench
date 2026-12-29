@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Says in the corner of the window that the Git for Windows on this computer is one with known
 // security problems (shared/git-version.ts): once each time the app is started, until the person
 // says of that version that they have heard it.

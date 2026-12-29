@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which other conversation works in a worktree. Asked before one is taken away with its
 // conversation (worktrees.ts): as long as another conversation says that it works there, it stays.
 //

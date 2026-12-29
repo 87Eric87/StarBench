@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The tool registry and the built-in tools. Nothing in this file depends on
 // Electron or the plugin kernel, so it can be exercised from a plain Node script.
 

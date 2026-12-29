@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The notices the app shows in a corner of the window for a moment: what they are, how many are
 // shown at once, and when each goes away by itself. Nothing here draws anything; Toasts.tsx does.
 

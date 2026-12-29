@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Whether a newer build of StarBench has been published: how a build is told from its tag, how
 // two builds compare, and which of the releases GitHub lists is the newest. Nothing in this file
 // talks to the network; asking GitHub is main/update-check.ts.

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // 插话, the part the main process and the page both go by: what waits, as it goes in one piece.
 import { MAX_ATTACHMENTS } from './attachments.ts'
 import type { Attachment } from './attachments.ts'

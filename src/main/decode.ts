@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Decoding the output of child processes. On Windows, console programs write in
 // the system code page (GBK on a Chinese system, for example), not UTF-8.
 

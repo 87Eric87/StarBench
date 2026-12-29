@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Characters that do not show where text is shown, though they are there when it is used: the
 // marks that turn the direction of text around (with them a command can read as something other
 // than what it does), the ones without any width, control characters, and the tag characters that

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The memory as the person sees it: a page in the main part of the window with every note, which
 // they can add to, change and delete, and the settings of the memory. Also the entry in the
 // sidebar that leads to it, and its row on the plugins page, where it is listed as a built-in

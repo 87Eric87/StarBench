@@ -1,0 +1,72 @@
+StarBench Plugin Exception 1.0
+Additional permission under section 7 of the GNU General Public License,
+version 3 (GNU GPLv3)
+
+1. Scope
+
+Each copyright holder granting this permission grants it only for the
+StarBench code to which that holder has attached it and only to the
+extent that holder can authorize the use. "Host" means the StarBench
+application, including its plugin loader and the implementation of its
+plugin interfaces, or a modified version of that application. This
+permission does not extend to code for which it has not been granted.
+
+2. Public Plugin Interface
+
+This is the set of extension points expressly offered to plugins in
+docs/plugins.md, docs/plugin-ui.md and types/starbench-plugin.d.ts in
+the StarBench source release for which this permission was granted.
+It includes the documented backend and UI entry points, injected
+services, lifecycle hooks, callbacks, data types, messages, components,
+styles and resources. It includes documented use of host-supplied UI
+objects and libraries. Access to private modules or undocumented host
+internals is not part of this interface. Merely editing documentation
+in a fork does not expand another copyright holder's grant.
+
+3. Qualifying Plugin
+
+A "Plugin" is a separately identifiable, optional extension that
+
+  (a) interacts with the Host only through the Public Plugin Interface,
+  (b) neither incorporates nor adapts Host implementation code and
+      does not patch or replace that implementation, and
+  (c) can be omitted without preventing the Host from being built,
+      installed, started or used for its normal non-plugin functions.
+
+A Plugin need not work on its own. It may have a backend, a UI or both.
+It may use separately licensed materials such as the MIT-licensed
+declarations, documentation, examples and plugins under their own terms.
+Such use does not by itself disqualify it. Calling external services or
+using independent libraries is not in itself interaction with the Host.
+
+4. Permission
+
+You may develop, modify, link, load, combine and run a Plugin with the
+Host, including in the same process, and propagate and convey the
+resulting combination. You may convey the Plugin separately or together
+with the Host, including in the same package or installer. To the extent
+needed to permit these acts, the Plugin may be licensed on terms of its
+copyright holders' choice, including proprietary terms. Those terms may
+not restrict recipients' rights in the Host under the GNU GPLv3.
+
+Solely because of this permitted combination, the GNU GPLv3 does not
+require the Plugin itself to be licensed under the GNU GPLv3 or its
+source to be provided as part of the Corresponding Source of the
+combination. This permission applies in particular to sections 5 and 6.
+
+5. Limits and downstream copies
+
+All other requirements of the GNU GPLv3 remain in force. In particular,
+the Host, changes to it and all required Host source, interface
+definitions and build and installation scripts remain subject to the
+applicable GNU GPLv3 requirements. Moving Host implementation code into
+a plugin package does not bring it within this permission.
+
+This permission does not change the license of any Plugin or any
+third-party material, or waive any obligation arising independently
+under those licenses. It does not limit any rights you otherwise have.
+
+Under section 7 you may remove this permission from a copy you convey
+or from any part of it. You need not extend it to your modifications.
+You may grant it for added material only to the extent you have the
+right to do so.

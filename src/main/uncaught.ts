@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What nobody caught. Plugins run in the main process, and much of what they set going the app
 // never calls: a timer of their own, the handler of a server they run, a connection nobody listens
 // to for errors, a promise nobody handles. Node hands what fails there to the whole process. Left

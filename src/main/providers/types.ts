@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the agent loop needs from a model service, whatever format the service speaks.
 
 import type { Cited } from '../../shared/cited.ts'

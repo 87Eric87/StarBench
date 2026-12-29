@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A turn that ended in an error, as its conversation keeps it. The reason a turn failed (the
 // service refused the request, the reply was cut short, a sign-in was over) was once only on the
 // page that watched the turn: going to another conversation and back, the message was there with

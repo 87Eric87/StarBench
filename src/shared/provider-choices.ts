@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What "添加模型" under 设置 → 模型 offers beside a model server of one's own and any other
 // service: the services the app knows by name, and signing in with an OpenAI account. All of
 // them stay on offer whatever is set up already; what is there is told with them. A service can

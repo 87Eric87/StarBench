@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The clients of the model services are made here, and nowhere else (test/sdk-clients.test.ts
 // looks). The two packages (`openai`, `@anthropic-ai/sdk`) read settings from the environment of the
 // process as a client is made, for whoever uses them from a script: an address, a key, an

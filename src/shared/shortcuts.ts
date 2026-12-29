@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { ui } from './ui-text.ts'
 // The app's keyboard shortcuts, in one place: what each does and the keys it is on. The keys are
 // fixed for now. Everything that reads a shortcut asks here, so that letting people choose their

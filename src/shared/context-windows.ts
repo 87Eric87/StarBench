@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // How many tokens the context of a well-known model holds, for the services that do not say so
 // in their list of models. Used last: what the person typed in for a model counts first, and
 // what the service itself says second (see the `models:info` handler in main/index.ts).

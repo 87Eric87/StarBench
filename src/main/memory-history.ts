@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import type { MemoryHistorySetting } from '../shared/memory-history.ts'
 import { isLocalAddress } from '../shared/types.ts'
 import type { MemoryBoundary, ProviderInfo, StoredMessage } from '../shared/types.ts'

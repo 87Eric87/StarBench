@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The look of the app: its dark colours, its light ones, or whichever of the two the system is
 // set to. Chosen under 设置 → 外观 and kept in the settings.
 

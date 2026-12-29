@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the person is asked about a connector's writing, in three places.
 // `WriteEnableAsk`: the question before writing is switched on for a connector at all, on the
 // connectors tab: what a model can then do, that every write is asked about, and what cannot be

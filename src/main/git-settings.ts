@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the settings of a repository may hold, for git to be run there (git.ts).
 //
 // Git does what `.git/config` says, and so do the programs that git starts (Git LFS is one).

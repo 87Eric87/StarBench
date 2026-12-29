@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Measures one request to a model while it runs: how long it took, when the first piece of the
 // reply came, what the service said it cost, and a guess at what the parts of the request weigh.
 // Light enough to run for every request: nothing of the request is copied. (trace.ts makes the

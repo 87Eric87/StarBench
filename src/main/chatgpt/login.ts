@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // One sign-in from start to finish: a listener on this computer for the browser to come back to,
 // the sign-in page opened in the browser, and the checks on what comes back.
 // Nothing in this file depends on Electron; the caller says how a browser is opened.

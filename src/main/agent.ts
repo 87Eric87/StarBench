@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The agent loop: send the conversation to the model, run the tools it asks for,
 // feed the results back, repeat until it answers without tool calls.
 // Nothing in this file depends on Electron.

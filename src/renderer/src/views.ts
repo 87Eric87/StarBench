@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The conversations the page holds at once. Several can be at work at the same time: the page
 // shows one of them and goes on following the others, so that going back to one shows it as it
 // stands by then. A view is kept for each conversation the page has on show, has sent a message

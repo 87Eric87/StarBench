@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Tool calls and background work use the original language. Only operations requested by the interface enter this scope.
 import { AsyncLocalStorage } from 'node:async_hooks'
 import { DEFAULT_UI_LANGUAGE } from '../shared/ui-language.ts'

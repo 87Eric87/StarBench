@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Keeping a conversation within the room a model has for it ("compaction"): what the person can
 // set about it, and from how many tokens on the app acts by itself. The work is done in
 // main/compaction.ts; here is what the page and the main process both have to know.

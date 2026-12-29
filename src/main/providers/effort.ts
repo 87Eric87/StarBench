@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the two OpenAI formats do about a level of thinking the service will not take. They send
 // the level the person chose as it is: unlike Anthropic's and Gemini's, these services do not say
 // beforehand which levels a model takes, and many of their models take none.

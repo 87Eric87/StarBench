@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What a model does again and again within one turn, with the same answer each time: the same line
 // of a file read for ever, or an edit sent anew although its old text is not in the file (GitHub
 // issue #8). Left alone it goes on until the steps of the turn are used up, and every step is a

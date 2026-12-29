@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which notes of the memory could be shared once and are kept to this computer now.
 //
 // A turn that read a note while it could be shared is told nothing of that (`memoryContext`

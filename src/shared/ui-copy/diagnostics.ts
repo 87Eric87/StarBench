@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Some diagnostics were originally English. Their default presentation stays verbatim: code, tools,
 // models, logs and files get it. For a person who reads 简体中文, simplified.ts can give one its words.
 export const diagnostics = [

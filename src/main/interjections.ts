@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the person sends into a conversation that is at work (插话). A turn takes one message and
 // then works by itself, step after step: the model writes, calls tools, reads what they gave, and
 // writes again. Until now nothing could be said to it meanwhile but "stop". A message sent then

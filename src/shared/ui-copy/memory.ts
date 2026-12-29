@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 export const memory = [
   ['原来的记忆设置文件找不到了。请逐个选择可以使用记忆的服务，其余服务会保持「不用」。', '原來的記憶設定檔找不到了。請逐一選擇可以使用記憶的服務，其餘服務會保持「不用」。', 'The previous memory settings file was missing. Choose which services may use memory. The rest will stay off.'],

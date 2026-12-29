@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 export const files = [
   ['文件写入中断，已保留恢复副本', '檔案寫入中斷，已保留復原副本', 'File write interrupted. A recovery copy is available.'],

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Where the programs the app starts by name are found. On Windows a program named without a
 // folder is looked for in the working folder before PATH: by Node itself when it starts a process
 // (unless the variable NoDefaultCurrentDirectoryInExePath is set, which Windows does not do), and

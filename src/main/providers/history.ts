@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Reading the stored conversation, shared by every provider's request builder.
 
 import { fileBlock, fileNote, goneImageNote, imageNote, leftImageNote, pdfNote } from '../../shared/attachments.ts'

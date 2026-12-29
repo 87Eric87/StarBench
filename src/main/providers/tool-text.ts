@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Tool calls that arrive inside the answer. A model writes a call as text, and it is the server
 // that takes the text apart and hands the call over as `tool_calls`. Some servers do not: they
 // were started without a parser for the model's format, or the model wrote the call a little

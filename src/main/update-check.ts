@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Looks whether a newer build of StarBench has been published. One request to one address at
 // GitHub, with nothing of the person in it: no key, no sign-in, no name of a folder or a model.
 // GitHub sees what any web server sees of a visitor, the computer's address on the network, and

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What failed in the main process where nobody caught it (main/uncaught.ts), said in the corner of
 // the window: which plugin it was, or that it was the app itself. And which plugin does not come to
 // its stop (main/plugins.ts).

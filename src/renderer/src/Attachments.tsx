@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The files a person puts with a message, in the page: how they are shown, in the message box
 // and in the conversation, and how a picture is made one that can be sent.
 

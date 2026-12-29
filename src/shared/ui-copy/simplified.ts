@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // 简体中文 for texts whose original wording is English. The other tables give every text in
 // 繁體中文 and in English; a text first written in English is its own key there, so a reader of
 // 简体中文 was shown the English sentence. A row here gives such a text its 简体中文 wording.

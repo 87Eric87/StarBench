@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { Fragment } from 'react'
 import { revealHidden } from '../../shared/hidden-chars.ts'
 import { ui } from '../../shared/ui-text.ts'

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the person sent into a conversation at work and the model has not been handed yet (插话):
 // a few lines above the text of the message box. While the conversation works they wait in the
 // main process, which hands them to the model once it has finished the step it is at

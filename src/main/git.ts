@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Git, as the app runs it. The app runs git for one thing, the worktrees of a repository
 // (worktrees.ts), and this is the only place git is started from.
 //

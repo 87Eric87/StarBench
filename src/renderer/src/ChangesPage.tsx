@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The page of what a conversation has changed: file by file the lines that came and those that
 // went, in the colours they are counted in under the message box (StatusRow.tsx), where a press on
 // a file leads here. The lines are kept with the conversation (shared/changed-lines.ts), so no file

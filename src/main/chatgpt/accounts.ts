@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Several ChatGPT accounts can be signed in at once, each as a provider of its own. What makes
 // two of them the same is the registration, not the person: OpenAI gives a registration (its
 // client id) to one person and one of their workspaces, so a person with a personal plan and a

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The notice for files of which the model in use gets only the place (GitHub issue #5): said as
 // they are put with a message, where before only their chips told it, when pointed at; and said
 // again where another model, picked before the message goes, makes it so.

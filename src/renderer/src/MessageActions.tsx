@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Under a message of the person's, before the time it was sent: 重新发送, 修改 and 复制, shown
 // while the pointer or the keyboard is on the message (styles.css). 重新发送 sends it once more
 // as it is; 修改 opens it where it stands, to be changed and sent. Either takes the conversation

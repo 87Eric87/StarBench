@@ -43,7 +43,7 @@ npm run dev
 
 ### 许可证
 
-提交的代码按本项目的 [MIT 许可证](LICENSE)发布。
+提交贡献时，你同意按相应文件的[许可条款](LICENSE)授权你的贡献。对 `src/` 中主程序的贡献采用 [GPL-3.0-only](LICENSES/GPL-3.0-only.txt)，并同时授予 [StarBench 插件例外 1.0](LICENSES/StarBench-Plugin-Exception-1.0.txt) 所列的额外许可。对 `src/` 以外项目自有文件的贡献采用 [MIT](LICENSES/MIT.txt)，除非另有标注。
 
 <a name="contributing-to-starbench"></a>
 
@@ -86,4 +86,4 @@ To use a separate data directory during development and keep your own conversati
 
 ### License
 
-Contributed code is released under the project's [MIT License](LICENSE).
+By submitting a contribution, you agree to license it under the [terms for the files you change](LICENSE). For the app in `src/`, you license your contributions under [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) and grant the additional permission in the [StarBench Plugin Exception 1.0](LICENSES/StarBench-Plugin-Exception-1.0.txt). Contributions to first-party files outside `src/` use the [MIT License](LICENSES/MIT.txt) unless otherwise marked.

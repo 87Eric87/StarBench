@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The pages an answer rests on, and where in it each is named: what the service that wrote the
 // answer says of that in fields of its own (Claude's citations of its web search). The words of
 // the answer are never read for it. An address, or a "[1]", that a model writes into them is text

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The repository on GitHub that a folder is a clone of, read from the clone's own settings. Git
 // itself is not run: a folder's settings can make git run programs of their choosing, and all
 // that is wanted here is one line of a small text file.

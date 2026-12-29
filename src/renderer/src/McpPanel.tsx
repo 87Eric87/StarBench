@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The MCP servers, as a tab of the plugins page. Each server is a row: what kind it is, how long it
 // took to start, how many tools it gives and what they cost every request, a gear that opens its
 // form, and a switch. Above the rows a search, and a menu to add a server by the form, from a

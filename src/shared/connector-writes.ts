@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What a connector may write, and how each such call is looked at: before the person is asked
 // about it, once more before it is sent (main/mcp.ts), and by the page, which says in the app's
 // own words what a call would do (PermissionBar). The three go by the functions of this file, so

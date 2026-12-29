@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The plugin kernel: a Cordis context plus the services plugins can inject.
 // Core features do not run as plugins; this file only exposes them to plugins.
 

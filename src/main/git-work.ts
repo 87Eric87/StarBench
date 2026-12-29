@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The app's own git work while it is under way (worktrees.ts), with what is written down right
 // after it, such as the record of a merge. The app waits for it before it quits (index.ts), as
 // either of two things happens to a git that is at work when the app is gone, by how it was

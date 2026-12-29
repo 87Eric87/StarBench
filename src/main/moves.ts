@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A conversation moved into another workspace (the sidebar: dragged there, or 移到… in its menu).
 // From its next message it works in that folder; what came before names paths of the folder it
 // was in then, and the model is told so in its instructions (`movedNote`).

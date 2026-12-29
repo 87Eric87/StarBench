@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { createContext, useContext } from 'react'
 import type { ComponentProps, ReactNode } from 'react'
 import { citedPlace } from '../../shared/cited.ts'

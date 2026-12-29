@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What passes between the two halves of a plugin: its code in the main process, and its
 // interface in the page. The interface asks and the main-process half answers (`call`); the
 // main-process half tells and the interface listens (`send`). Each plugin has a line of its own:

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What read_file says of a file that holds no text (GitHub issue #5): a PDF, a Word or Excel file,
 // an archive, a picture, a program. Such a file used to come back as its bytes read as text: tens of
 // thousands of characters of nothing, in the model's context. It is told by how the file begins, so

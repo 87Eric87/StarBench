@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which models of a provider show in the list of models (ModelControl.tsx). A service lists every
 // model it has, each dated version among them, and the list gets long; so the person can tick the
 // ones that are to show (设置 → 模型 → 可用模型). Here is what is kept of that and what follows

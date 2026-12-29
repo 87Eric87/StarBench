@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What a deleted conversation left behind: files of its own that could not be deleted as it was,
 // because another program held one of them just then, as happens with an attachment that was
 // opened from the conversation (since 0.1.0-r.16). The conversation is gone all the same. Its id is

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The marks a session can be given in the list: small line drawings, each in a colour of its own,
 // so that a session is found again by its shape and its colour.
 

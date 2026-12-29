@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 export const worktree = [
   ['个文件', '個檔案', 'files'],

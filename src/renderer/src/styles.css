@@ -1,3 +1,4 @@
+/* GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt. */
 /* Plugins draw in this window too, and lean on some of what is here: the custom properties for
    the colours and the font for code just below, and the classes btn, btn-primary, btn-small,
    hint and code. Those names are a promise (PLUGIN_STYLE in shared/plugin-ui.ts, held by a test):

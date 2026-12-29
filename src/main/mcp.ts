@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // MCP client: connects to the Model Context Protocol servers listed in mcp.json
 // and offers their tools to the model. Servers run as separate processes (or
 // remote services), so unlike plugins they need no trust in this process.

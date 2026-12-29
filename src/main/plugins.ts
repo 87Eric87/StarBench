@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Finds plugins on disk and starts or stops them on the kernel.
 //
 // A plugin is a folder under the plugins directory with a package.json and an

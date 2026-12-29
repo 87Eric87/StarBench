@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The connections of every request the main process makes with Node's own fetch (the model
 // services, remote MCP servers, the GitHub connector, the update check) go through undici from npm,
 // a patch release newer than the one built into this Electron's Node. That one throws where nothing

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { ui } from './ui-text.ts'
 // What the app says about itself on the About page of the settings: where its code is, where
 // to report a problem, and who makes it. The version is not here: it is read from the app

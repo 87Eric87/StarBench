@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The addresses in an answer: which of them lead to the web, and which name a file on this
 // computer. A model that made a picture shows it as `![sunset](sunset.png)`: a path in the
 // folder of the conversation, which the page cannot go to by itself.

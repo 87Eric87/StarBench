@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The `.git` folder of a repository, looked at as plain data before git is run there (git.ts).
 //
 // What lies in `.git` tells git where to go: which settings it goes by, which repository a worktree

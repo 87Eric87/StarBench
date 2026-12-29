@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { currentUiLanguage, ui } from './ui-text.ts'
 // When a conversation was last gone on with, as a person would say it looking down the list:
 // "刚刚", "3 分钟前", "今天 14:32", "昨天 09:10", "5 天前", and past a month the date.

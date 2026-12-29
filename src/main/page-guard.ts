@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the window lets its page do besides showing the app: go to another address, and have what
 // a browser asks permission for. The page is the app's own, and what it shows of a model's answers
 // it draws itself (links open in the real browser, pictures are fetched only when asked for), so

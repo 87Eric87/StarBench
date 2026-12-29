@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Whether a model may read a folder. The person was asked about it (TrustDialog.tsx) and said yes,
 // to the folder by its path and to the place that path led to. A path is no more than a name: a
 // folder of a repository can become a link with the next pull, which says nothing about it, and

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Keeping a conversation within the room a model has for it. Three things are done, the
 // cheapest first: a tool result is cut to fit before it is ever sent (`fitTokens`); old tool
 // results are cleared from what is sent; and what is older than the latest part of the

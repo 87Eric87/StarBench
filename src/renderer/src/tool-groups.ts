@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Calls of tools next to each other in a conversation, drawn as one group once there are enough of
 // them (the person's ask of 2026-12-10, after a clickable mock-up): one line that says how many
 // calls, of which kinds, and how they ended, which opens to the calls themselves. Nothing here

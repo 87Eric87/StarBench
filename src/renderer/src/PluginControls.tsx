@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The controls the app hands to the interfaces of plugins, so that a plugin's panel looks and
 // behaves like the rest of the window: a slider for a number between two ends, a switch, and a
 // field to type in. Each takes a value and tells of a new one; none keeps the value itself.

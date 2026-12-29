@@ -1,21 +1,46 @@
-MIT License
+StarBench licensing
+Copyright (c) 2026 龍櫻Longying and other respective copyright holders
 
-Copyright (c) 2026 龍櫻Longying
+Desktop application
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The first-party StarBench application implementation in src/ and any
+other files expressly marked for this purpose are licensed under the
+GNU General Public License, version 3 only (GPL-3.0-only),
+with the StarBench Plugin Exception 1.0 under section 7.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  Base license       LICENSES/GPL-3.0-only.txt
+  Additional grant   LICENSES/StarBench-Plugin-Exception-1.0.txt
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This includes the implementation of the plugin loader, the host end of
+the plugin API, UI integration and host-side messaging. The exception is
+not an alternative license for the Host. Files carrying their own terms
+and third-party material are governed by their respective notices.
+
+MIT materials
+
+Unless otherwise marked, the MIT License covers the other first-party
+materials in this source tree outside src/, including
+
+  types/starbench-plugin.d.ts
+  docs/plugins.md and docs/plugin-ui.md, including their code samples
+  examples/ and skills/, including copies of the plugin declarations
+  plugins/debug/
+
+  MIT license and original notice   LICENSES/MIT.txt
+
+Moving Host code outside src/ or compiling or bundling it does not put
+it under MIT. Each third-party plugin has its own license. The authors
+choose its terms subject to the rights in its components.
+
+Existing notices and third-party materials
+
+Material released under MIT through 0.1.0-r.19 retains its MIT permission
+and notices. The licensing change applies from the next revision onward.
+Neither this index nor the exception relicenses third-party code or
+changes the terms of the license documents themselves. Preserve all
+applicable notices. See individual files and accompanying notices for
+other copyright holders and third-party terms. The ChatGPT and GitHub
+marks remain the property of their respective owners.
+
+For official StarBench releases, the source for each version is on its
+release page at https://github.com/Longying-2403/StarBench/releases.

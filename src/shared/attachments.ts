@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The files a person puts with a message: pictures, which go to a model that can see; text files,
 // whose content is put in front of what was typed; PDFs, which go as they are to the services that
 // read them (`readsPdfs`); and any other file, of which the model is told how large it is and where

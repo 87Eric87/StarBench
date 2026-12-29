@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // 重新发送 and 修改, the buttons under a message of the person's: the conversation goes back to
 // that message, which is sent once more, as it was or as changed. What came after it goes from
 // the conversation: the answers, the later messages, what plugins wrote meanwhile, and the errors

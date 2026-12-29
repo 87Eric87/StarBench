@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the app keeps of what it asked of the model services, and what DeepSeek says is left on
 // an account (main/usage.ts keeps both, UsagePage.tsx and the row under the message box show
 // them). The numbers of each request are added up by day, service and model: requests and

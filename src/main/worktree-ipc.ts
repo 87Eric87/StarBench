@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The page's way to the worktrees (`WorktreeApi` in shared/worktree.ts): what a folder is to
 // git, the person's yes to git in a repository, and the state, the merging and the taking away
 // of the worktree a conversation works in. What it needs of the rest of the app it is handed

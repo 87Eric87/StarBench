@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The pictures of a conversation, kept in files of their own beside it (B20 in KNOWN_ISSUES.md).
 //
 // A session file used to hold each picture as base64 text, and a turn writes the whole session at

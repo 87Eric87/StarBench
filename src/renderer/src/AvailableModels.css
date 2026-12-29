@@ -1,3 +1,4 @@
+/* GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt. */
 /* 设置 → 模型 → 可用模型 (AvailableModels.tsx). The models take what the page has left and scroll
    by themselves, so that the search above them and the box below them stay in view. styles.css
    comes after this file and wins where two rules weigh the same: what has to hold against its

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which of the app's own files cannot be read for now, and which were broken: told by whoever reads
 // each of them (json-file.ts), and told to the page (shared/own-files.ts).
 // Nothing in this file depends on Electron.

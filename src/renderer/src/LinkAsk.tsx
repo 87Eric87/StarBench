@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { webPlace } from '../../shared/links.ts'
 import type { WebPlace } from '../../shared/links.ts'

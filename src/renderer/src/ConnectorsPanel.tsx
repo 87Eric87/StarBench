@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The connectors, as a tab of the plugins page: services the app knows how to reach by itself
 // (shared/connectors.ts). Each is a row: whose token it has, how many tools it gives and what they
 // cost every request, a gear that opens what is kept of it, and a switch. One that has no token

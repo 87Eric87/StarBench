@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the conversation shows of the memory (main/memory.ts): the notice above the message box
 // when a model has kept, changed or removed a note, the question asked before a note that looks
 // sensitive is kept, and how the memory's tool calls read in the record of the conversation.

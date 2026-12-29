@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A message of the person's that runs long, folded to its first lines, with a button that opens it
 // whole and folds it again. Only the drawing changes: what was sent, and what is kept, stays as it was.
 

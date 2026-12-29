@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // "Sign in with ChatGPT" for open-source apps: the requests and checks of the OAuth flow that
 // lets model requests use the signed-in person's ChatGPT plan instead of an API key.
 // Written against https://developers.openai.com/siwc/token-sharing-open-source .

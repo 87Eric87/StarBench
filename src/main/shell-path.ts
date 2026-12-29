@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Whether the shell of Windows finds by a path what Node finds there. It is the shell that opens
 // files, and points them out in their folder.
 //

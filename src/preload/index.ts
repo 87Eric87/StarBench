@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { contextBridge, ipcRenderer, webUtils } from 'electron'
 import type { MemoryApi, MemoryEvent } from '../shared/memory.ts'
 import type { OwnFilesApi, OwnFilesState } from '../shared/own-files.ts'

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Keeps the record of what was asked of the model services (shared/usage.ts) in a small file of
 // its own in the app's data folder, and asks DeepSeek what is left on an account.
 //

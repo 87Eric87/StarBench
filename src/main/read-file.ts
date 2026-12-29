@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Formats a read_file result while the original line numbers and the model's budget are both known.
 
 import { charsWithin, estimateTokens } from '../shared/stats.ts'

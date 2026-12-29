@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A record of what passes between the app and a model: each request as it was sent, the reply
 // as it came, what it cost and how long it took. Kept for whoever watches (a plugin that shows
 // it, for telling why a model behaves as it does) and for nobody else: while no one watches,

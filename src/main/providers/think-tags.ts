@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Thinking that arrives inside the answer. Some model servers do not keep a model's thinking
 // apart from its answer: the text opens with the thinking between <think> and </think>, and the
 // answer follows. With some models not even that: the template they are prompted with writes

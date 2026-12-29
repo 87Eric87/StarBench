@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The usage section of the settings: what is left on each DeepSeek account, with the line below
 // which the person is told, and what the app asked of each model service, added up over today,
 // this month or the last thirty days. The numbers are the app's own record (shared/usage.ts): of

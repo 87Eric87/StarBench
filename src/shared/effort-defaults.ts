@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The level of thinking a well-known model starts at. Such a model has no "nothing chosen": the
 // slider rests on this level from the first, and the level is sent like one the person chose, so
 // that what is shown is what is used. A model that is not here keeps "nothing chosen": nothing

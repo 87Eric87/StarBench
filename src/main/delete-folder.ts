@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Deletes a folder with all that is in it, and nothing that a link in there leads to.
 //
 // On Windows, neither git nor Node can be left to it:

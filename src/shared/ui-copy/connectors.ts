@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 // The connectors: their tab of the plugins page, and what the main process says of them.
 export const connectors = [

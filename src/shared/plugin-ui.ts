@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // How the page reaches the files of a plugin's interface. A plugin keeps them in a `ui/` folder
 // of its own, and the page asks for them under an address of the app's own making:
 //

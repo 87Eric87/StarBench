@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Connectors: services the app knows how to reach by itself, so that the person only gives a
 // token. Each is an MCP server underneath (main/connectors.ts, main/mcp.ts). What is fixed about
 // one is written here, where the page reads it to show it and the main process goes by it: its

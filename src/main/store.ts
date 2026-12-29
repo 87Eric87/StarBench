@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Settings and session persistence under Electron's per-user data directory.
 // API keys and ChatGPT sign-ins are encrypted with the OS credential store (DPAPI / Keychain /
 // libsecret); they are never written in plain text or sent to the renderer.

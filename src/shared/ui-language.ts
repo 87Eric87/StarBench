@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 /** Interface languages, named as their readers know them in the settings menu. */
 export const UI_LANGUAGES = [
   { id: 'zh-CN', name: '简体中文' },

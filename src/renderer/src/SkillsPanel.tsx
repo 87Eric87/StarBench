@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The Skills, as a tab of the plugins page: which there are, where each comes from, and the way to
 // the folder they are added to. It was a section of the settings before. With many of them, a
 // search over their names and descriptions finds one.

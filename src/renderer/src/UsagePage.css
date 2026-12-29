@@ -1,3 +1,4 @@
+/* GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt. */
 /* The usage section of the settings (UsagePage.tsx), and DeepSeek's balance in the row under the
    message box (Balance.tsx). A balance below the person's line reads in the warning's yellow, one
    that takes no more calls in the red of an error, as the cards of a refused or a failed tool do. */

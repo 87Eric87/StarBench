@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The plugins, as a page in the main part of the window: which there are, switching them on
 // and off, starting one again after its files were changed, opening its panel, and what went
 // wrong with one. Reached from the sidebar. Beside them, in tabs of the same page, the connectors

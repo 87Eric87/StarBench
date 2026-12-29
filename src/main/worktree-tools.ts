@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What a model has in a conversation that works in a worktree (shared/worktree.ts): a few lines
 // of its instructions that say where it is, and five tools for the worktree. They are the app's
 // own way to commit and merge, through main/worktrees.ts: no hook runs, nothing reaches the

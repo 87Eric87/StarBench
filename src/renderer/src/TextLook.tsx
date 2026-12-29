@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The look of the text (设置 → 外观): how large the conversation is written, and the fonts of the
 // app and of its code. The choice lives in the settings (shared/text-look.ts); here it is put on
 // the page, and chosen.

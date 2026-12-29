@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The memory: notes the model keeps from one conversation to the next, about the person and about
 // a workspace. What a note is, how the notes are written into the instructions of a conversation,
 // which notes a conversation goes on seeing once it has begun, and what in a note looks like

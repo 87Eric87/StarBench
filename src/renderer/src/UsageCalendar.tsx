@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The days of use as a picture, on the usage page: a column for each of the last weeks, a square
 // for each day, the darker the more tokens were asked for that day, and beside it what the days add
 // up to (shared/usage.ts: weeksUpTo, dayLevels, dayStats). A day pointed at shows a card with what

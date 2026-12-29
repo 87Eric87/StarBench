@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the window itself is drawn with, outside the page: its ground until the page has drawn
 // and, on Windows, the three buttons the system draws over the page's upper right corner where
 // the window has no title bar. The colours are the page's own (styles.css); a test holds them to it.

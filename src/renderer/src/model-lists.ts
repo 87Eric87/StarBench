@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the page knows of the models each service lists. A service is asked where its models
 // matter: as the list of models is opened (ModelControl.tsx), and as 设置 → 模型 is (Settings.tsx).
 // Its last answer is kept while the app runs, so that what was learned in one place shows at once

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The row under the message box that says what the conversation has cost so far: how many
 // requests it took and how fast the model wrote, how many tokens went back and forth, and how
 // full the model's context is; how many lines of files came and went, once there are any; and,

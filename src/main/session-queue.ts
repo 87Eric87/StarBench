@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The order in which things are done with the file of a session (store.ts): one after another, as
 // they were asked for, the saves of a turn among them.
 //

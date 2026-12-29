@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The blue dots of what is new (shared/news.ts): which tabs bear one, as the app says when the page
 // first asks, and gone from a tab as soon as it is opened. The sidebar shows one on the way to such a
 // tab, the page on the tab itself.

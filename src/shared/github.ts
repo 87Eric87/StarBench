@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // GitHub in an answer: which links lead there, and which words of an answer name a pull request,
 // an issue or a commit of the repository the conversation's folder is a clone of. Such words are
 // made links, so that they can be pressed like the ones a model wrote out itself.

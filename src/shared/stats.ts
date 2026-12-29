@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the app measures of a conversation: how many requests it took, how long they and the
 // tools ran, what they cost in tokens, and how full the model's context is. The numbers are kept
 // with the conversation. Nothing here draws anything (StatusRow.tsx does) and nothing here talks

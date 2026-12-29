@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // How the files a conversation changed are named and counted, the same in the card under the
 // message box (StatusRow.tsx) and on the page that shows their lines (ChangesPage.tsx).
 

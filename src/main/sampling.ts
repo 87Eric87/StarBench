@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The sampling settings plugins add to model requests: temperature, top_p and the like, and
 // their say in whether a turn is a plain chat.
 // Nothing in this file depends on Electron or the plugin kernel.

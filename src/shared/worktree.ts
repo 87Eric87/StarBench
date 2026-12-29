@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { currentUiLanguage, ui } from './ui-text.ts'
 // A worktree of the app's making: a second checkout of a repository, in a folder of its own
 // inside the repository, on a git branch of its own. A conversation that works in one changes

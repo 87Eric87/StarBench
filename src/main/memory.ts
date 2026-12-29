@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The memory: notes the model keeps from one conversation to the next. Each note is a Markdown
 // file in the app's data folder, those that hold everywhere in `memory/global/`, those of a
 // workspace in a folder of their own under `memory/workspaces/`. Nothing of it lies in the

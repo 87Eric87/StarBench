@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The turns of a conversation as the rail at its left edge tells them (TurnRail.tsx): a mark for
 // each message of the person, with what they wrote and how the answer to it begins, and how the
 // marks are laid out and drawn. Nothing here touches the page.

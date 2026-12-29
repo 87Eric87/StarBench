@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Where an address ends that an answer writes out with nothing around it: "见 https://example.com/1。"
 // The Markdown reader makes a link of it up to the next space, less the English signs at its end.
 // But Chinese puts no space there. The full stop, the closing bracket and the words behind an

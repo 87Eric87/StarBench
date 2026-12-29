@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Only app-authored interface copy is looked up here. Arguments can include paths, names and service replies.
 import { DEFAULT_UI_LANGUAGE } from './ui-language.ts'
 import type { UiLanguage } from './ui-language.ts'

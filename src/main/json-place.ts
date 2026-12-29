@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Where a text stops being JSON: a line and a column, and nothing of the text.
 //
 // `JSON.parse` says what is wrong in words of its own, which differ from one version of V8 to the

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The question before a conversation is put into 完全权限: what the model then does without asking,
 // and what can come of it. It is asked each time that mode is chosen; the other modes are chosen at
 // once (ModeMenu.tsx). The no has the keyboard, Escape is a no, and so is a press beside the

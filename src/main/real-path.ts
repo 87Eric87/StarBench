@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Where a path really lies once the links on its way are followed, found out one link at a time.
 //
 // The system follows links by itself, whatever is asked of a path (`realpath`, `stat`, reading the

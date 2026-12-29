@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Asks an OpenAI-compatible service which models it has and what it knows about one of them,
 // so the app can show the real version name and offer the thinking levels the model accepts.
 // Nothing in this file depends on Electron.

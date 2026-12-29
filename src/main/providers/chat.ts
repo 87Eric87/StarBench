@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // OpenAI-compatible chat completions: DeepSeek, xAI and most other services, the model servers
 // people run on their own machines among them.
 

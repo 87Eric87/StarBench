@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The categories of the archived conversations (GitHub issue #6): the person sorts what they have
 // put away under names of their own. A category is nothing but its name, kept with each
 // conversation that stands in it (`Session.archiveCategory`): there is no list of categories

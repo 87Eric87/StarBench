@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Google's Gemini through its own API (generateContent). Google's OpenAI-compatible endpoint, which
 // chat.ts speaks to, serves the same models, but only this API lets them search Google and read
 // web pages while they work with the app's tools, and hands over summaries of their thinking.

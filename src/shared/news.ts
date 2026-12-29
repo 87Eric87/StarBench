@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What is new in a build, and where (the person's ask of 12-12): a blue dot on the tab of a new
 // feature, and on the way to that tab in the sidebar, until the person has opened it; the build's
 // fixes and other changes are listed on the About page, without a dot. Nothing here reads or writes

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // A file the person put with a message of theirs, looked at in the window when it is pressed in the
 // conversation (AttachmentRow's `onOpen`): a picture as large as the window lets it be, the words of
 // a text file as they went with the message. Both are what the message kept; nothing is read from

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Finding conversations by what was said in them. Nothing in this file depends on Electron or
 // on where the conversations are kept: it is handed them, and says which ones match.
 

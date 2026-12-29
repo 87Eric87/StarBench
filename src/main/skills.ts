@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Skills: folders holding a SKILL.md that teaches the model how to do one kind
 // of task. The model always sees each skill's name and description, and reads
 // the full instructions only when a task calls for them.

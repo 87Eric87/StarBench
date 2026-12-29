@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The name of the conversation, at the top of it (App.tsx), where its folder's whole path stood
 // before. A press makes the name a box to change it in, as 重命名 does in the sidebar (SessionRow in
 // Sidebar.tsx): Enter, or leaving the box, keeps what was typed; Escape gives it up. A conversation

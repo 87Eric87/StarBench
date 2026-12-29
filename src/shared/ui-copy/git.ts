@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 export const git = [
   ['这个仓库有文件或文件夹的名字不是 UTF-8，Windows 无法按原名检出它。请先在主文件夹改好这个名字并提交，再试一次。', '這個儲存庫有檔案或資料夾的名稱不是 UTF-8，Windows 無法按原名簽出它。請先在主資料夾改好這個名稱並提交，再試一次。', 'A tracked file or folder name is not UTF-8. Windows cannot check it out under its original name. Rename it in the main folder and commit the change, then try again.'],

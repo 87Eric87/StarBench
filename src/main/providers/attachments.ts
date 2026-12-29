@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The pictures and the PDFs of a user message, as far as the request builders need them. (The text
 // files of a message are part of its text: `userText` in history.ts.) See shared/attachments.ts for
 // what an attachment is.

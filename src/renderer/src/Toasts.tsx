@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The notices in the top right corner of the window. What a notice is, how long it stays and how
 // many are shown at once is in shared/toasts.ts; this draws them.
 

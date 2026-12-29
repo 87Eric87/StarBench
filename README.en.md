@@ -870,4 +870,8 @@ For what is planned next, see the [roadmap](ROADMAP.md#english).
 
 ## License
 
-[MIT](LICENSE)
+The StarBench desktop app (`src/`, including the plugin loader and the host implementation of the plugin API) is licensed under [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) with the [StarBench Plugin Exception 1.0](LICENSES/StarBench-Plugin-Exception-1.0.txt).
+
+Authors of qualifying third-party plugins may choose their own license, including a proprietary license, and distribute their plugins with the app. A plugin must be a distinct, optional extension that interacts with the app only through the public [backend](docs/plugins.md#english) or [UI](docs/plugin-ui.md#english) APIs. It must not copy, adapt, patch or replace the implementation of the app. GPLv3 still applies when you distribute the app or a modified version of it.
+
+Unless otherwise marked, first-party files outside `src/` use the [MIT License](LICENSES/MIT.txt), including plugin type declarations, documentation, examples, skills and the bundled debug panel. Material released under MIT in 0.1.0-r.19 and earlier versions remains available under those terms. See [LICENSE](LICENSE) for the scope of each license.

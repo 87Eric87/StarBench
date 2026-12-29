@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Connectors: the app's own entries to services (shared/connectors.ts). Each is an MCP server
 // whose address the code gives. Here its token is checked, kept and sent; the connection, the
 // tools and their limits are the MCP manager's (`setFixed`, mcp.ts).

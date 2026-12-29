@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface copy in Simplified Chinese, Traditional Chinese (Taiwan), and English.
 export const services = [
   ['这个服务在 {0} 秒内没有列完它的模型。', '這個服務在 {0} 秒內沒有列完它的模型。', 'The service did not finish listing its models within {0} seconds.'],

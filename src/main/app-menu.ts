@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The window's menu. An app that sets none gets one of Electron's making, whose keys work although
 // the bar is hidden: Ctrl+R reloads the page and Ctrl+Shift+I opens the developer tools, in the
 // packaged app as well. A reload loses what the page holds while a turn goes on in the main

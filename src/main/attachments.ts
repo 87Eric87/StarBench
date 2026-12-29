@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Reading the files a person puts with a message, and judging what each is sent as: a picture, a
 // text, or a file whose place is told (any other, and a text or a picture too large to send).
 // Files picked in the system dialog are read from the disk; files dropped on the message box or

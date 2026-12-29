@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // DeepSeek's balance where the person sees it: a widget in the row under the message box, beside
 // the three of StatusRow.tsx, and a notice in the corner, once, when it falls below the line they
 // set on the usage page. What the balance is and how it is had: shared/usage.ts, main/usage.ts.

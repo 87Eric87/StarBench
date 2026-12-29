@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What is said where git is not run in a repository because of what lies in its `.git`
 // (git-folder.ts, git-settings.ts): what it is and where, what git would do by it, and the way out.
 //

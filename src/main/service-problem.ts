@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Why a model service did not do what it was asked, in a few words for the person. Each service
 // words its refusals its own way, in English and at any length; what tells them apart is the HTTP
 // status, a few words most of them use, and the code of a connection that failed. Used where a

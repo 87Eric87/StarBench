@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What plugins can do in conversations (GitHub issue #3, its first part): write a message into one,
 // under a name of their own (`ctx.chat.append`), and hear what is said in them (`ctx.chat.observe`).
 // A plugin's message is kept as a message of its own kind (`PluginMessage`), never as the person's

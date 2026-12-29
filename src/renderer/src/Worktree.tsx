@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the page shows of worktrees (shared/worktree.ts): the switch that puts a new chat into
 // one, the question before git is run in a repository for the first time, what the bar above the
 // message box says of the worktree a conversation works in, the record a merge leaves in the

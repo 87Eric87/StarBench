@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Text that is whole. A character outside the first 65,536 of Unicode (an emoji, a rarer Chinese
 // character) is written in JavaScript as two units, and a string cut by its length can end between
 // the two. Half a character is nothing that can be written down in UTF-8: put into the body of a

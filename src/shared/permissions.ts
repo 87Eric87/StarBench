@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What a model may do in a conversation without asking, as the person set it for that
 // conversation. Used by the agent loop, which goes by it, and by the page, which shows it.
 

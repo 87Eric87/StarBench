@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The app's own tooltips. An element says what it is with `data-tip`, and one layer for the whole
 // window shows that text beside it while the pointer rests on it or the keyboard is on it: in the
 // app's colours and type, where the system's own tooltip (`title`) comes in the system's.

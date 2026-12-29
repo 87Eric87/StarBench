@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Types shared between the main process, the preload bridge and the renderer.
 
 import type { Attachment, AttachmentsRead } from './attachments.ts'

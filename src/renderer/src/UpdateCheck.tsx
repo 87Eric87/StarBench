@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The look for a newer build, as the page shows it. On the About page of the settings: a button
 // that looks now, a line that says what the last look found, and the switch that lets the app look
 // by itself. In the corner of the window: a notice when a look of the app's own finds a newer

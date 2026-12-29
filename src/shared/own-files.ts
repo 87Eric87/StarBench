@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { ui } from './ui-text.ts'
 // What the person is told where a file the app keeps its own data in cannot be read for now, or is
 // broken (main/json-file.ts): another program holds it, as a virus scanner or a backup does for a

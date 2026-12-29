@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which Git for Windows is too old to be run without a word about it. Git's maintainers told of
 // security problems in November 2026; Git for Windows has the fixes from 2.56.1 on (README,
 // CHANGELOG). The app says so in the corner of its window when the git it would run is older.

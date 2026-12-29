@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Where an API key, or a token in the headers of a remote MCP server, may be sent. Over https it
 // may go anywhere. Over plain http it crosses the network as it is, so only to this computer, or to
 // a local-network address written as a number: a name could be answered for by another machine on

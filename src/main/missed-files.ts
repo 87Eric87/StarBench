@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // On Windows, git does not find all that is in a folder, though Node does:
 //
 //   - Windows takes dots and blanks off the end of a name as git asks for what is in a folder. So

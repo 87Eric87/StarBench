@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // How often the person said yes to a folder since the page came up. What was asked of a folder
 // before their yes and turned down is asked again as this goes up: the pictures of an answer, the
 // repository on GitHub, how a worktree stands.

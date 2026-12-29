@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which lines a conversation has added to files and taken out of them, and how many: as `git diff`
 // would say it, with each file held against what it was before the conversation first wrote it,
 // however often it was written since. A line that was written twice counts once, and a file that is

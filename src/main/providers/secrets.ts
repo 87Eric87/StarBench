@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Keeps keys and passwords out of what is told of a request that failed. A service can say the key
 // back in its refusal, and fetch quotes an address or a key that it cannot use. What an error says
 // goes to the page and into the conversation's file, to the plugins that watch requests (trace.ts)

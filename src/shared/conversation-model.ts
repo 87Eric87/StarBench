@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The model a conversation goes on with (GitHub issue #2): each conversation keeps the model it was
 // last sent to, or that the person picked in it since (`Session.model`), and is given it back when
 // it is opened again. A new chat starts with the model picked last, wherever that was. One that

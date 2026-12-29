@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // What the person is told of the files the app keeps its own data in (shared/own-files.ts). Those
 // that cannot be read for now, and those that were broken, are said in the corner of the window.
 // While the settings cannot be read, that is all the window shows: nothing is done without them.

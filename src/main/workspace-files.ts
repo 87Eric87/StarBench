@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The files an answer points to: pictures that the page shows in the conversation, and files a
 // link in it opens. Only what lies in the folder of the conversation is ever read or opened,
 // like everything the tools do. The one other file that is opened is one the person put with a

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The shape of settings.json, how older shapes are brought up to date, and the changes the
 // settings page can make. Nothing in this file depends on Electron or touches the disk.
 

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Small JSON files (sessions, settings, plugin state) read and replaced atomically.
 //
 // On Windows a file cannot be replaced while anything has it open, even just

@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The services' own web search, as each one tells of it in its replies. What is read here goes to
 // the page (what was searched for, and what was found) and with the reply into the conversation.
 // Shapes found with real requests on 2026-11-23: DeepSeek chat completions with

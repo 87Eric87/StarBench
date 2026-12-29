@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Tries a provider out as its form has it, before it is saved (the 测试 button of the form), in
 // two steps the page takes one after the other. First the service is asked for its models, which
 // shows whether it can be reached, and with most services whether it takes the key. Then the model

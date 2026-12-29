@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which language the person writes in, as far as the letters themselves tell. The model is told
 // it in so many words, so that it thinks in that language (`thinkingIn` in agent.ts): asked only
 // to think "in the language the user writes in", a real model that thinks in English by habit

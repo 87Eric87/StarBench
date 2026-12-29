@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // The worktrees of a repository, as the app makes them, merges them and takes them away
 // (shared/worktree.ts says what one is). Everything here runs git through main/git.ts and is
 // held to what stands there: only where the person allowed it and the `.git` folder is one that

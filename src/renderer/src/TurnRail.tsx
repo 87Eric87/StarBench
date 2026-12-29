@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 import { useEffect, useMemo, useState } from 'react'
 import type { RefObject } from 'react'
 import { ui } from '../../shared/ui-text.ts'

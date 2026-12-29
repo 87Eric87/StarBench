@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Interface sentences that include React children keep their links, emphasis and accessible controls in each language.
 import { Fragment, useSyncExternalStore } from 'react'
 import type { ReactNode } from 'react'

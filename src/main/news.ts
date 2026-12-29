@@ -1,3 +1,4 @@
+// GPL-3.0-only with additional permission under section 7. See LICENSES/StarBench-Plugin-Exception-1.0.txt.
 // Which tabs with a new feature the person has opened (shared/news.ts says which there are): kept in
 // news.json in the app's data folder, so that a dot stays until its tab is opened, and does not come
 // back after that. No dot after a first start, where everything is new; none either after going back
