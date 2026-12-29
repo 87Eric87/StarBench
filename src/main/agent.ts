@@ -8,6 +8,7 @@ import { continueResult, continueTool, makeView, searchTool } from './active-con
 import type { ActiveContext, Capture } from './active-context.ts'
 import { ContextCost } from './context-cost.ts'
 import { decisionView } from './decision-view.ts'
+import { focusQuestion } from './decision-focus.ts'
 import { forResult, loadOf } from './context-adaptive.ts'
 import { digest } from './result-store.ts'
 import type { CompactionSettings } from '../shared/compaction.ts'
@@ -687,9 +688,13 @@ function requestOf(talk: Talk): ModelRequest {
   // the app in front of the first message after each move (main/moves.ts), put in before what was
   // compacted is taken away; a plain chat has nothing of the app's.
   const context = historyOf(talk)
-  const view = !plain && !opts.moves?.length && opts.activeContext?.decisionRead
-    ? decisionView(context, lastSummary(context), opts.activeContext.decisionRead)
-    : context
+  let view: readonly StoredMessage[] = context
+  if (!plain && !opts.moves?.length) {
+    if (opts.activeContext?.decisionRead)
+      view = decisionView(context, lastSummary(context), opts.activeContext.decisionRead)
+    else if (opts.activeContext?.decisionFocus)
+      view = focusQuestion(context, lastSummary(context))
+  }
   const kept = sendable(plain ? context : withMoveNotes(view, opts.moves))
   // Asked for once: the instructions say whether tools of connected services are among them.
   const tools = plain ? [] : [...opts.tools.specs()]

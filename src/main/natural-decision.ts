@@ -2,7 +2,7 @@ import type { PhaseRequest } from './phase-decision.ts'
 
 // Recognize a single positive question using subject names from the cited
 // handoff. No guesses about implicit subjects, approvals or compound rules.
-export function naturalDecision(text: string, names: readonly string[]): PhaseRequest | undefined {
+export function naturalDecision(text: string, names: readonly string[]): Extract<PhaseRequest, { kind: 'question' }> | undefined {
   if (text.length > 400 || /[\r\n<>"\x00-\x1f]/.test(text)) return
   const lower = text.toLowerCase()
   const subjects = [...new Set(names)].filter(s => s && lower.includes(s.toLowerCase()))

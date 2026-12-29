@@ -11,6 +11,6 @@ export function isCompressionProfile(value: unknown): value is CompressionProfil
 // An explicit rollback also disables experimental flags in the launch environment.
 export function compressionFlags(settings: CompressionPreferences, inherited?: string): string | undefined {
   if (settings.profile === 'classic') return undefined
-  if (settings.profile === 'verified') return 'stable-truth,stable-schema-retry'
+  if (settings.profile === 'verified') return 'stable-truth,stable-schema-retry,decision-focus'
   return inherited
 }

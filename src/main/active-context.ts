@@ -47,6 +47,7 @@ export interface ActiveContext {
   currentDecisions?: boolean
   scopedDecisions?: boolean
   truthTables?: boolean
+  decisionFocus?: boolean
   decisionRead?: 'check' | 'joint' | 'natural-check' | 'natural' | 'routing' | 'routing-check' | 'intent' | 'intent-check' | 'meaning' | 'sources' | 'mixed' | 'guarded'
   schemaRetry?: boolean
   actionView?: import('./context-action.ts').ActionView
@@ -128,6 +129,7 @@ export function policy(flags: string | undefined, root: string, sessionId: strin
     currentDecisions: set.has('stable-current'),
     scopedDecisions: set.has('stable-scope'),
     truthTables: set.has('stable-truth'),
+    ...(set.has('stable-truth') && set.has('decision-focus') ? { decisionFocus: true } : {}),
     ...(decisionRead ? { decisionRead } : {}),
     ...(set.has('stable-schema-retry') ? {schemaRetry:true} : {}),
     actionView: set.has('stable-action-lean') ? 'lean' : set.has('stable-action-split') ? 'split' :

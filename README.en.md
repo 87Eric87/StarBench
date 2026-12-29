@@ -362,7 +362,11 @@ Three meters appear below the composer after the first reply. Once the model has
 
 Choose **Preserve decisions** under Settings → General → Compaction mode to keep recognized user decisions, sources and conditions in summaries. Retrying malformed summaries or invalid citations can add model requests. StarBench stores some full tool outputs locally by conversation so the model can read them in pages. Models can still misread exceptions. Check the original request before acting on important decisions such as a release.
 
-The default, **Use launch settings**, uses classic compaction unless the environment overrides it. Choose **Classic compaction** to explicitly disable enhancements. Switching affects subsequent turns and manual compactions and leaves existing summaries intact. If you save settings in r.19 after downgrading, select Preserve decisions again when you upgrade.
+The default, **Use launch settings**, uses classic compaction unless the environment overrides it. Choose **Classic compaction** to explicitly disable enhancements. Switching affects subsequent turns and manual compactions and leaves existing summaries intact.
+
+StarBench saves a separate copy of just the mode in `compaction-profile.json` in the user data folder. If r.19 drops the mode while saving settings, upgrading can recover it without reverting changes to automatic compaction, its threshold or its token ceiling. Choosing **Use launch settings** clears this preference.
+
+For supported questions with verifiable sources, Preserve decisions adds a hint to the outgoing request. For example, permission to publish in a phase can differ from permission to skip review. An intervening unverified instruction prevents reuse of an old phase verdict. Hints leave stored messages and tool permissions unchanged.
 
 As a conversation grows, each request carries more history and can eventually exceed the model's context limit. Before that happens, StarBench compacts the conversation in three steps, starting with the least expensive.
 
