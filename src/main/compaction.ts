@@ -76,7 +76,7 @@ export function lastSummary(stored: readonly StoredMessage[]): number {
   return -1
 }
 
-const SAME_READ = '[File text unchanged since the previous full read of this path.]'
+const SAME_READ = '[Same text as the previous full read of this path. Line endings and a final newline are not compared.]'
 
 // Only compare what the model can see, from line one through EOF. A later request may no
 // longer include the first copy, so never store the short line or make it a dependency.
@@ -683,39 +683,27 @@ export async function compact(job: CompactJob): Promise<CompactResult> {
   let old: Pick<Clearable, 'at' | 'note'>[] = eligible
   let freed = real(eligible.reduce((sum, entry) => sum + entry.saves, 0))
   if (reads && old.length && [...reads.files.values()].some((indexes) => indexes.length > 1)) {
-    // Try keeping the newest full read. A short older version below WORTH_CLEARING must
-    // never be the only one left when the larger new version is cleared.
+    // Even the last full read may predate a partial read or a read under another path.
+    // When clearing it, also clear earlier copies too short to meet WORTH_CLEARING.
     const candidates = new Set(old.map((entry) => entry.at))
-    const newest = new Set<number>()
     const earlier: typeof old = []
     for (const indexes of reads.files.values()) {
-      if (indexes.length < 2) continue
-      const last = indexes.at(-1)!
-      newest.add(last)
-      if (!candidates.has(last)) continue
+      if (indexes.length < 2 || !candidates.has(indexes.at(-1)!)) continue
       for (const at of indexes.slice(0, -1)) {
         if (!candidates.has(at)) earlier.push({ at, note: clearedNote((messages[at] as ToolResult).content) })
       }
     }
+    if (earlier.length) old = old.concat(earlier).sort((a, b) => a.at - b.at)
     // Removing the first copy expands the next surviving read. Charge its full size.
-    const savings = (entries: typeof old): number => {
-      const trial = messages.slice()
-      for (const { at, note } of entries) trial[at] = { ...(trial[at] as ToolResult), cleared: note }
-      const short = fileReads(trial, start).short
-      let difference = 0
-      for (let i = start; i < trial.length; i++) {
-        const m = trial[i]
-        if (m.role === 'tool') difference += weights[i] - weigh(short.get(i) ?? m)
-      }
-      return Math.round(difference)
+    const trial = messages.slice()
+    for (const { at, note } of old) trial[at] = { ...(trial[at] as ToolResult), cleared: note }
+    const short = fileReads(trial, start).short
+    let savings = 0
+    for (let i = start; i < trial.length; i++) {
+      const m = trial[i]
+      if (m.role === 'tool') savings += weights[i] - weigh(short.get(i) ?? m)
     }
-    const first = old.filter((entry) => !newest.has(entry.at))
-    freed = savings(first)
-    if (used - freed <= job.limit) old = first
-    else {
-      if (earlier.length) old = old.concat(earlier).sort((a, b) => a.at - b.at)
-      freed = savings(old)
-    }
+    freed = Math.round(savings)
   }
   const clear = (problem?: string): CompactResult => {
     for (const { at: index, note } of old) (messages[index] as ToolResult).cleared = note

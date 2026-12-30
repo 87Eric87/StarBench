@@ -5,6 +5,7 @@ import { CARRY_ON, SAID_BEFORE, carriedTokens, compact, dropThinking, fitTokens,
 import type { CompactJob } from '../src/main/compaction.ts'
 import { weigh } from '../src/main/meter.ts'
 import { pluginText } from '../src/main/plugin-chat.ts'
+import { readFilePage } from '../src/main/read-file.ts'
 import { chatMessages } from '../src/main/providers/chat.ts'
 import { thinkingReturns } from '../src/main/providers/history.ts'
 import type { Connection } from '../src/main/providers/index.ts'
@@ -60,7 +61,7 @@ test('only the same complete read in the visible history is shortened, without c
   const saved = structuredClone(history)
   const [first, short, changed, repeated, reverted] = outputs(history)
   assert.deepEqual([first, changed, reverted], [pageA, pageB, pageA])
-  assert.match(short, /^\[.*unchanged.*\]$/i)
+  assert.equal(short, '[Same text as the previous full read of this path. Line endings and a final newline are not compared.]')
   assert.ok(estimateTokens(short) < 30)
   assert.equal(repeated, short)
   assert.deepEqual(history, saved)
@@ -82,31 +83,61 @@ test('partial reads, warnings, unrelated paths and ambiguous calls cannot stand 
   assert.ok(outputs([...first, ...fullRead('2', warning)])[1].includes('[Repeated: keep this warning.]'))
 })
 
-test('clearing old reads keeps the latest version even when an earlier duplicate pointed at the old one', async () => {
+test('a change from CRLF to LF and the removal of a final newline can give the same displayed text', () => {
+  const lines = [words(50), words(50)]
+  const before = readFilePage(lines.join('\r\n') + '\r\n', true, 1, 10, 30000)
+  const after = readFilePage(lines.join('\n'), true, 1, 10, 30000)
+  assert.equal(before, after)
+  const [, short] = outputs([...fullRead('1', before), ...fullRead('2', after)])
+  assert.match(short, /Line endings and a final newline are not compared/)
+})
+
+test('clearing older results does not reserve a full read even when keeping it would fit', async () => {
   const history = [user('read'), ...fullRead('1', pageA), ...fullRead('2', pageA), ...fullRead('3', pageB)]
   const total = () => sendable(history).reduce((n, m) => n + storedWeight(m), 0)
   const before = total()
   const { mark } = await compact(job(history, { base: 0, limit: 1300 }))
   assert.equal(mark?.before, before)
   assert.equal(mark?.after, total())
-  assert.deepEqual(outputs(history), [note(pageA.length), note(pageA.length), pageB])
+  assert.deepEqual(outputs(history), [note(pageA.length), note(pageA.length), note(pageB.length)])
   assert.ok(mark!.after <= 1300)
+})
+
+async function checkClearedAfterEdit(call: ToolCall, page: string) {
+  const history = [user('read'), ...fullRead('1', pageA), ...fullRead('2', pageA), says('', [call]), result(call.id, page)]
+  const { mark } = await compact(job(history, { base: 0, limit: 1300 }))
+  assert.equal(mark?.cleared, 3)
+  assert.deepEqual(outputs(history), [note(pageA.length), note(pageA.length), note(page.length)])
+  assert.equal(mark?.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))
+  assert.equal(outputs([...history, ...fullRead('4', pageA)]).at(-1), pageA)
+}
+
+test('a newer partial read can be cleared without leaving a stale full read', async () => {
+  const text = Array.from({ length: 80 }, (_, i) => words(12, 'new line ' + i)).join('\n')
+  const page = readFilePage(text, true, 1, 60, 30000)
+  const call = { id: '3', name: 'read_file', arguments: JSON.stringify({ path: 'file.ts', offset: 1, limit: 60 }) }
+  await checkClearedAfterEdit(call, page)
+})
+
+test('a newer read under another spelling of the path can be cleared without leaving a stale full read', async () => {
+  for (const path of ['./file.ts', '/workspace/file.ts']) {
+    await checkClearedAfterEdit(reads('3', path), pageB)
+  }
 })
 
 test('clearing cannot leave just a small old version, or bill a restored full read as a single line', async () => {
   for (const old of ['1\ttiny\n[EOF]', pageB]) {
     const history = [user('read'), ...fullRead('1', old), ...fullRead('2', pageB), user(words(350))]
     const { mark } = await compact(job(history, { base: 0, limit: 500 }))
-    const sent = outputs(history)
-    assert.ok(!sent.includes(old) || sent[1] === pageB)
-    assert.doesNotMatch(sent[1], /unchanged/i)
+    assert.deepEqual(outputs(history), [note(old.length), note(pageB.length)])
     assert.ok(mark && mark.after <= 500)
     assert.equal(mark.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))
   }
 })
 
 test('the first surviving duplicate expands and counts at full weight after clearing', async () => {
-  const history = [...fullRead('1', pageA), ...fullRead('2', pageB), ...fullRead('3', pageB), user(words(200))]
+  // The recent quarter includes the last read, but stops at the intervening user message.
+  const history = [user(words(2400)), ...fullRead('1', pageA), ...fullRead('2', pageB), user(words(500)), ...fullRead('3', pageB)]
   const { mark } = await compact(job(history, { base: 0, limit: 1500 }))
   assert.deepEqual(outputs(history), [note(pageA.length), note(pageB.length), pageB])
   assert.equal(mark?.after, sendable(history).reduce((n, m) => n + storedWeight(m), 0))

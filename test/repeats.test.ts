@@ -315,7 +315,7 @@ test('identical full reads are short on the wire only, and never hide the loop w
   assert.deepEqual(events.flatMap((e) => e.type === 'tool_result' ? [e.output] : []), answers)
   const replies = sent.at(-1)!.messages.filter((m) => m.role === 'tool').map((m) => m.content)
   assert.equal(replies[0], answers[0])
-  assert.match(replies[1], /^\[.*unchanged.*\]$/i)
+  assert.equal(replies[1], '[Same text as the previous full read of this path. Line endings and a final newline are not compared.]')
   assert.match(replies[2], /\[Repeated: .* 3 times /)
   assert.match(replies[4], /^1\tfn changed\(\) \{\}/)
 
